@@ -28,6 +28,7 @@
     "@anticrm/core":"~0.5.0",
     "@anticrm/platform":"~0.5.0",
     "@anticrm/model-workbench":"~0.5.0",
-    "@anticrm/model-core":"~0.5.0"
+    "@anticrm/model-core":"~0.5.0",
+    "@anticrm/model-chunter":"~0.5.0"
   }
 }
