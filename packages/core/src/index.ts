@@ -21,4 +21,5 @@ export * from './memdb'
 export * from './client'
 export * from './operator'
 export * from './query'
-export { default } from './component'
+
+export { default, coreId } from './component'
