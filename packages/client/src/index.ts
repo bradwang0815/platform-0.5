@@ -15,14 +15,17 @@
 
 import { plugin } from '@anticrm/platform'
 import type { Metadata, Plugin, Resource } from '@anticrm/platform'
-import type { Storage } from '@anticrm/core'
+import type { Storage, TxOperations } from '@anticrm/core'
+import type { LiveQuery } from '@anticrm/query'
+
+export type Client = Storage & LiveQuery & TxOperations
 
 const PluginClient = 'client' as Plugin
 
 export default plugin(PluginClient, 
   {
     function: {
-      GetClient: '' as Resource<() => Promise<Storage>>
+      GetClient: '' as Resource<() => Promise<Client>>
     },
     metadata: {
       ClientUrl: '' as Metadata<string>
