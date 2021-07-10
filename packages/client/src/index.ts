@@ -20,9 +20,9 @@ import type { LiveQuery } from '@anticrm/query'
 
 export type Client = Storage & LiveQuery & TxOperations
 
-const PluginClient = 'client' as Plugin
+export const clientId = 'client' as Plugin
 
-export default plugin(PluginClient, 
+export default plugin(clientId, 
   {
     function: {
       GetClient: '' as Resource<() => Promise<Client>>
