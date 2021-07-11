@@ -17,6 +17,7 @@ import { Builder } from '@anticrm/model'
 
 import { createModel as coreModel } from '@anticrm/model-core'
 import { createModel as workbenchModel } from '@anticrm/model-workbench'
+import { createModel as contactModel } from '@anticrm/model-contact'
 import { createModel as chunterModel } from '@anticrm/model-chunter'
 // import { createModel as taskModel } from '@anticrm/model-task'
 
@@ -24,6 +25,7 @@ const builder = new Builder()
 
 coreModel(builder)
 workbenchModel(builder)
+contactModel(builder)
 chunterModel(builder)
 // taskModel(builder)
 
