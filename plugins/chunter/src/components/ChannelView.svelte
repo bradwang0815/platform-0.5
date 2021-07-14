@@ -26,7 +26,6 @@
   const client = getClient()
 
   function onMessage(event: CustomEvent) {
-    console.log(event.detail)
     client.createDoc(chunter.class.Message, space, {
       content: event.detail
     })
