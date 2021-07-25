@@ -13,7 +13,6 @@
 // limitations under the License.
 //
 
-import { getLocale } from '@anticrm/platform'
 import LoginApp from './components/LoginApp.svelte'
 
 /*!
@@ -27,6 +26,4 @@ export default async () => ({
   component: {
     LoginApp
   },
-  status: await import(`../lang/status_${getLocale()}.json`),
-  string: await import(`../lang/string_${getLocale()}.json`)
 })
