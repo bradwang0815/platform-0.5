@@ -32,6 +32,10 @@ export interface Organization extends Contact {
   name: string
 }
 
+export interface Employee extends Person {
+  
+}
+
 export const contactId = 'contact' as Plugin
 
 export default plugin(contactId, {
