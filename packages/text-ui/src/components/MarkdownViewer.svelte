@@ -15,18 +15,17 @@
 -->
 
 <script lang="ts">
-  import { parseMessage } from '@anticrm/text'
-  import MessageViewer from './MessageViewer.svelte'
-
-  interface DocRef {
-    _class: string
-    id: String
-  }
+  import Node from './Node.svelte'
 
   export let message: string
-  export let refAction: (doc: DocRef) => void = () => {}
+
+  let dom: HTMLElement
+
+  const parser = new DOMParser()
+
+  $: dom = parser.parseFromString(message, 'application/xhtml+xml').firstChild as HTMLElement
 </script>
 
-<MessageViewer message={parseMessage(message)} refAction={refAction} />
-
-
+{#each dom.childNodes as node}
+  <Node {node}></Node>
+{/each}
