@@ -26,17 +26,18 @@ export class SvelteRenderer  {
   }
 
   updateProps(props: Record<string, any>): void {
-    console.log(props)
     this.component.$set(props)
   }
 
   onKeyDown(props: Record<string, any>): boolean {
     if (this.component.onKeyDown)
-      this.component.onKeyDown()
+      return this.component.onKeyDown(props.event)
     return false
   }
 
   destroy(): void {
+    if (this.component.done)
+      this.component.done()
     this.component.$destroy()
   }
 }
