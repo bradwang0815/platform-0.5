@@ -19,7 +19,6 @@ import { mergeIds } from '@anticrm/platform'
 
 export default mergeIds(coreId, core, {
   class: {
-    Attribute: '' as Ref<Class<Attribute<PropertyType>>>,
     TypeString: '' as Ref<Class<Type<string>>>
   }
 })
