@@ -21,14 +21,13 @@ import type { Employee } from '@anticrm/contact'
 export interface Project extends Space {}
 
 export interface Task extends Doc {
-  candidate: Ref<Employee>
+  assignee: Ref<Employee>
 }
 
-export const recruitId = 'recruit' as Plugin
+export const taskId = 'task' as Plugin
 
-export default plugin(recruitId, {
+export default plugin(taskId, {
   icon: {
-    RecruitApplication: '' as Asset,
-    Vacancy: '' as Asset
+    Task: '' as Asset,
   },
 })
