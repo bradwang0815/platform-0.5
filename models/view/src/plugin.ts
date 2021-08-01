@@ -19,6 +19,7 @@ import view, { viewId } from '@anticrm/view'
 
 export default mergeIds(viewId, view, {
   component: {
-    StringEditor: '' as AnyComponent
+    StringEditor: '' as AnyComponent,
+    StringPresenter: '' as AnyComponent
   }
 })
