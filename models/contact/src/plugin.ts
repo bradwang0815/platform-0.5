@@ -15,7 +15,11 @@
 
 import { mergeIds } from '@anticrm/platform' 
 import contact, { contactId } from '@anticrm/contact'
+import type { AnyComponent } from '@anticrm/ui'
 import {} from '@anticrm/core'
 
 export const ids = mergeIds(contactId, contact, {
+  component: {
+    PersonPresenter: '' as AnyComponent,
+  }
 })
